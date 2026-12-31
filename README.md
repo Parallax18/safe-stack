@@ -1,6 +1,6 @@
 # Skills
 
-A collection of agent skills, listed as a resource on [getdrella.com](https://getdrella.com).
+A collection of skill files that exist to ensure that building software is safe, clean, maintainable, secure, and the builder maintains control and a mental map of the work. Listed as a resource on [getdrella.com](https://getdrella.com).
 
 Each skill lives in its own folder under `skills/` and follows the open
 [Agent Skills](https://agentskills.io) format: a `SKILL.md` file with YAML
